@@ -1,0 +1,11 @@
+{
+  "name": "logseq-reset-flashcards",
+  "version": "0.0.1",
+  "description": "Instantly resets card next-schedule to force-allow cramming",
+  "main": "index.js",
+  "logseq": {
+    "id": "logseq-reset-flashcards",
+    "icon": "icon.svg"
+  },
+  "author": "InternalSeverError"
+}
